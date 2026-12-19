@@ -1,3 +1,27 @@
-# criptografia-modulo2
-criptografia-modulo2 site para criptografar e descriptografar texto em linguagem base64 e cifra de césar 
-  Para utiliza-lo, primeiramente abra o index.html e depois basta escolhar sua linguagem de preferência(se for base64, pode utilizar a vontade, se for cifra de césar, você precisa escolher um número), colocar seu texto na caixa abaixo, selecionar codificar e só codificar sua mensagem que o resultado aparece! Ou você pode utilizar esse link também: https://bielkh.github.io/criptografia-modulo2/
+# Criptografia — Módulo 2
+
+Site para **criptografar e descriptografar textos** em **Base64** e **cifra de César**, feito como projeto do módulo 2. 🔐
+
+## Como usar
+
+1. Escolha a linguagem de preferência (Base64 ou cifra de César — na cifra de César, escolha também um número de deslocamento);
+2. Coloque seu texto na caixa;
+3. Selecione **codificar** ou **decodificar** e clique para ver o resultado aparecer.
+
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+
+## Como abrir
+
+```bash
+git clone https://github.com/heyitsgabriel/criptografia-modulo2.git
+```
+
+Depois, abra o arquivo `index.html` no navegador — ou acesse a demo: https://heyitsgabriel.github.io/criptografia-modulo2/
+
+## Autor
+
+Gabriel da Silva Rocha — [GitHub](https://github.com/heyitsgabriel) · [LinkedIn](https://www.linkedin.com/in/gabriel-dev-junior/)
