@@ -317,3 +317,19 @@ h4 {
       margin-top: 50px;
   }
 }
+
+
+/* Responsividade (mobile): empilha os blocos e evita corte/rolagem
+   horizontal, preservando o visual no desktop. */
+img { max-width: 100%; height: auto; }
+@media (max-width: 768px) {
+    body { overflow-x: hidden; overflow-y: auto; }
+    .container1, .container2, .container3 { flex-wrap: wrap; }
+    .cabeçalho { max-width: calc(100vw - 24px); }
+    textarea, input, select, button { max-width: 100%; }
+    textarea { width: 100%; }
+}
+@media (max-width: 480px) {
+    .cabeçalho { height: auto; padding: 10px; }
+    h1 { font-size: 1.4rem; }
+}
